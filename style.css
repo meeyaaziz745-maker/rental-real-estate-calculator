@@ -1,7 +1,7 @@
 /* Preserve native slider semantics and keyboard navigation. */
 [data-testid="stMainBlockContainer"] {max-width:1130px;padding:4.5rem clamp(1rem,4vw,4rem) 2rem;}
 [data-testid="stSidebar"] {background:#f5f6fa;color:#192e43;}
-[data-testid="stSidebarUserContent"] {padding-top:1rem;padding-bottom:1rem;}
+[data-testid="stSidebarUserContent"] {padding-top:.25rem;padding-bottom:1rem;}
 [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap:.75rem}
 [data-testid="stSidebar"] label p {font-weight:600;color:#24364c;}
 [data-testid="stSidebar"] [data-testid="stSliderTickBar"] {font-variant-numeric:tabular-nums;color:#506277;}
@@ -14,7 +14,7 @@
 .dashboard h1 {font-size:clamp(1.75rem,3.05vw,2.55rem);font-weight:750;letter-spacing:-.038em}
 .dashboard .subtitle {font-size:1rem; color:var(--quiet);margin:7px 0 22px;}
 .dashboard .hero {background:linear-gradient(106deg,#112a44,#194961);color:white;border-radius:17px;position:relative;overflow:hidden;display:flex;align-items:center;min-height:177px;}
-.dashboard .house {position:absolute;height:100%;width:49%;right:2%;bottom:0;}
+.dashboard .house {position:absolute;height:100%;width:49%;right:2%;bottom:0;object-fit:contain;}
 .heroText {padding:24px 30px;position:relative;z-index:1}
 .kicker {font-size:1rem;font-weight:600;letter-spacing:.01em;color:#deecf5;}
 .total {font-size:clamp(2rem,3.7vw,3.15rem);font-weight:700;letter-spacing:-.035em;line-height:1.23;margin:3px 0 10px;}

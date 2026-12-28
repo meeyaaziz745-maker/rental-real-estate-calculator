@@ -4,6 +4,7 @@ Run locally with conda env create -f environment.yml, then
 conda activate rental-calculator and streamlit run streamlit_app.py.
 Streamlit reruns this script whenever one of the six sidebar sliders changes.
 """
+from base64 import b64encode
 from pathlib import Path
 
 import streamlit as st
@@ -84,7 +85,7 @@ else:
     status = "Surplus"
 
 # All interpolated values below come from numeric sliders or local assets.
-house = (ROOT / "house.svg").read_text(encoding="utf-8")
+house = b64encode((ROOT / "house.svg").read_bytes()).decode("ascii")
 st.html(f"""
 <div class="dashboard">
   <h1>Rental Real Estate Calculator</h1>
@@ -96,7 +97,7 @@ st.html(f"""
       <div class="monthly"><span class="badge {'loss' if monthly < 0 else ''}">{status}</span>
       {dollars(monthly, True)} per month</div>
     </div>
-    {house}
+    <img class="house" alt="" src="data:image/svg+xml;base64,{house}">
   </section>
   <div class="grid">
     <section class="panel">
