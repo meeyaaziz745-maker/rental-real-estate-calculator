@@ -1,0 +1,32 @@
+<svg class="house" viewBox="0 0 395 180" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="287" cy="83" r="64" fill="#efb978"/>
+  <g stroke="#e7faf6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 157H384M48 165h224m14 0h32M88 172h77" opacity=".45"/>
+    <path d="M29 108q-13-5-4-16q-6-11 6-15q1-16 14-17q16 3 16 19q12 6 6 17q8 19-16 22q-18 4-22-10Z" fill="#327b7c"/>
+    <path d="M45 156V75m-8 11 8 10 10-12m-10 25-12-9"/>
+    <path d="M62 130q-11-8-4-19q-5-8 3-12q0-14 12-15q12 2 13 17q10 9 1 17q2 14-11 16Z" fill="#26596c"/>
+    <path d="M73 157v-54m-7 6 7 10 7-9"/>
+    <path d="M336 157v-32m28 32v-24" />
+    <path d="M335 66q-16 26-16 52c0 24 31 24 31 0q0-26-15-52ZM363 89q-12 21-12 41c0 16 24 16 24 0q0-20-12-41Z" fill="#37817e"/>
+    <path d="M335 157v-53m-7 9 7 9 8-11m20 46v-39m-6 8 6 6 6-6"/>
+    <path d="M90 157V84l51-48h102l34 48v73Z" fill="#245269"/>
+    <path d="M212 83V31h13v53" fill="#315c6e"/>
+    <path d="M141 37H244l39 48H183Z" fill="#183850"/>
+    <path d="M163 44h77M172 53h76M179 62h76M186 71h76M195 80h74" opacity=".45"/>
+    <path d="M88 157V83l53-49 52 49v74Z" fill="#316078"/>
+    <path d="M79 86l62-59 61 59-6 4-55-52-56 52Z" fill="#e6f1e9"/>
+    <path d="M121 70h40v27h-40Z" fill="#ffdd9d"/>
+    <path d="M141 70v27m-20-14h40m-46 15h52" stroke="#204057" stroke-width="2.5"/>
+    <path d="M192 109V81l58-46 57 46v76H192Z" fill="#1c445d"/>
+    <path d="M182 85l68-56 67 56-6 4-61-50-62 50Z" fill="#e6f1e9"/>
+    <path d="M207 157v-51h87v51m-80-43h73m-73 10h73m-73 10h73m-73 10h73" opacity=".8"/>
+    <circle cx="250" cy="74" r="11" fill="#f9dc9e"/><path d="M250 63v22m-11-11h22" stroke="#245269" stroke-width="2"/>
+    <path d="M82 108h116v6H82Z" fill="#e5ede2"/>
+    <path d="M95 115v42m89-42v42m-55-2v-34h24v34" fill="#173850"/>
+    <path d="M102 123h17v18h-17zm60 0h16v18h-16z" fill="#f6d396"/>
+    <path d="M110 123v18m60-18v18" stroke="#173850"/>
+    <path d="M148 138v4m-22 10h30m-35 5h40"/>
+    <path d="M41 157q0-14 15-10q4-13 15-7q11-18 20 4q17-6 21 13Zm245 0q0-15 16-11q6-20 20-10q9-8 16 8q18 0 18 13Z" fill="#4c9589"/>
+    <path d="M80 41q6-4 12 3q3-7 11-6m213-13q6-4 12 3q3-7 11-6m-3 18q5-3 9 2q3-5 9-4" stroke-width="2"/>
+  </g>
+</svg>
